@@ -38,9 +38,8 @@ Credits: [OnyX](https://titanium-software.fr/en/onyx.html)
 ## Screenshots
 
 <div align="center">
-    <img src="Public/Screenshots/Screenshot1.png" alt="Tinker Finder tab" width="500">
-    <br/>
-    <img src="Public/Screenshots/Screenshot2.png" alt="Tinker Dock tab" width="500">
+    <img src="Public/Screenshots/Screenshot1.png" alt="Tinker Finder tab" width="400">
+    <img src="Public/Screenshots/Screenshot2.png" alt="Tinker Dock tab" width="400">
 </div>
 
 ## Notes
